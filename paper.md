@@ -209,5 +209,5 @@ Yao, S., Zhao, J., Yu, D., et al. (2023). ReAct: Synergizing reasoning and actin
 
 ---
 
-*Correspondence: Ope Olatunji — olatunji.ope@gmail.com*  
+*Correspondence: Ope Olatunji — ope.olatunji@outlook.com*  
 *Source data and experimental artifacts available at: github.com/agenticmail*
