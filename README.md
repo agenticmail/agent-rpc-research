@@ -7,3 +7,5 @@ A research paper comparing two paradigms for inter-agent communication: structur
 **Affiliation:** AgenticMail / OpenClaw
 
 📄 [Read the full paper](paper.md)
+
+<!-- smoke-test marker — SMOKE.md step 4 -->
